@@ -1,0 +1,189 @@
+{
+  "users": [
+    {
+      "id": "user-cyber-noir-demo",
+      "email": "demo@promptbill.ai",
+      "passwordHash": "demo123",
+      "created_at": "2026-01-10T00:00:00.000Z"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "user-cyber-noir-demo",
+      "email": "demo@promptbill.ai",
+      "business_name": "Promptbill Studio",
+      "business_address": "Grid Sector 7, Cyber-Delta Block 4, Neo Tokyo Area",
+      "business_phone": "+1 (555) 908-1102",
+      "business_email": "billing@promptbill.io",
+      "logo_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=120&h=120&q=80",
+      "created_at": "2026-01-10T00:00:00.000Z",
+      "updated_at": "2026-05-22T00:00:00.000Z"
+    }
+  ],
+  "clients": [
+    {
+      "id": "client-neomart",
+      "user_id": "user-cyber-noir-demo",
+      "name": "Hana Takahashi",
+      "email": "hana@neomart.net",
+      "phone": "+81 3 5555 0192",
+      "company": "NeoMart Synergies",
+      "address": "Shibuya Sky Tower, Level 44, Tokyo, Japan",
+      "avatar_url": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=facearea&facepad=2&w=256&h=256&q=80",
+      "created_at": "2026-02-15T00:00:00.000Z",
+      "updated_at": "2026-02-15T00:00:00.000Z"
+    },
+    {
+      "id": "client-pixelkraft",
+      "user_id": "user-cyber-noir-demo",
+      "name": "Viktor Vance",
+      "email": "v.vance@pixelkraft.io",
+      "phone": "+1 (305) 555-0143",
+      "company": "PixelKraft Interactive",
+      "address": "Ocean Drive Plaza, Suite 90, Miami, FL, USA",
+      "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=facearea&facepad=2&w=256&h=256&q=80",
+      "created_at": "2026-03-22T00:00:00.000Z",
+      "updated_at": "2026-03-22T00:00:00.000Z"
+    },
+    {
+      "id": "client-a6kehp11t",
+      "user_id": "user-cyber-noir-demo",
+      "name": "Valued Customer",
+      "email": "billing@valuedcustomer.com",
+      "phone": "",
+      "company": "",
+      "address": "Extracted via AI",
+      "avatar_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=facearea&facepad=2&w=150&h=150&q=80",
+      "created_at": "2026-05-22T06:37:53.356Z",
+      "updated_at": "2026-05-22T06:37:53.356Z"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv-1001",
+      "user_id": "user-cyber-noir-demo",
+      "client_id": "client-neomart",
+      "invoice_number": "INV-2026-001",
+      "status": "paid",
+      "issue_date": "2026-05-01",
+      "due_date": "2026-05-15",
+      "currency": "INR",
+      "subtotal": 3500,
+      "tax_rate": 10,
+      "tax_amount": 350,
+      "discount": 0,
+      "total": 3850,
+      "notes": "Thank you for collaborating on the Cyber Infrastructure Overhaul.",
+      "terms": "Net 15 days. Payments accepted via wire or USDC.",
+      "paid_at": "2026-05-14T10:30:12.000Z",
+      "paid_amount": 3850,
+      "created_at": "2026-05-01T08:00:00.000Z",
+      "updated_at": "2026-05-14T10:30:12.000Z"
+    },
+    {
+      "id": "inv-1002",
+      "user_id": "user-cyber-noir-demo",
+      "client_id": "client-pixelkraft",
+      "invoice_number": "INV-2026-002",
+      "status": "unpaid",
+      "issue_date": "2026-05-10",
+      "due_date": "2026-05-24",
+      "currency": "INR",
+      "subtotal": 1800,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount": 100,
+      "total": 1700,
+      "notes": "Retainer for Neo-Noir creative direction services.",
+      "terms": "Immediate payment appreciated.",
+      "paid_at": null,
+      "paid_amount": 0,
+      "created_at": "2026-05-10T09:15:00.000Z",
+      "updated_at": "2026-05-10T09:15:00.000Z"
+    },
+    {
+      "id": "inv-1003",
+      "user_id": "user-cyber-noir-demo",
+      "client_id": "client-neomart",
+      "invoice_number": "INV-2026-003",
+      "status": "draft",
+      "issue_date": "2026-05-20",
+      "due_date": "2026-06-03",
+      "currency": "INR",
+      "subtotal": 1250,
+      "tax_rate": 5,
+      "tax_amount": 62.5,
+      "discount": 0,
+      "total": 1312.5,
+      "notes": "Draft invoice for Phase 2 website UI improvements.",
+      "terms": "Net 14 days.",
+      "paid_at": null,
+      "paid_amount": 0,
+      "created_at": "2026-05-20T14:45:00.000Z",
+      "updated_at": "2026-05-20T14:45:00.000Z"
+    },
+    {
+      "id": "inv-3h83k360k",
+      "user_id": "user-cyber-noir-demo",
+      "client_id": "client-a6kehp11t",
+      "invoice_number": "INV-2026-0004",
+      "status": "draft",
+      "issue_date": "2026-05-22",
+      "due_date": "2026-06-05",
+      "currency": "INR",
+      "subtotal": 196,
+      "tax_rate": 10,
+      "tax_amount": 19.6,
+      "discount": 0,
+      "total": 215.6,
+      "notes": "Thank you for your business.",
+      "terms": "Net 14 Days. Please submit payments in full.",
+      "paid_at": null,
+      "paid_amount": 0,
+      "created_at": "2026-05-22T06:37:53.356Z",
+      "updated_at": "2026-05-22T06:37:53.356Z"
+    }
+  ],
+  "invoiceItems": [
+    {
+      "id": "item-1",
+      "invoice_id": "inv-1001",
+      "description": "Holographic Front-End Engineering Services",
+      "quantity": 35,
+      "rate": 100,
+      "amount": 3500
+    },
+    {
+      "id": "item-2",
+      "invoice_id": "inv-1002",
+      "description": "Cyberpunk Landing Page Design & Brand Sprints",
+      "quantity": 1,
+      "rate": 1800,
+      "amount": 1800
+    },
+    {
+      "id": "item-3",
+      "invoice_id": "inv-1003",
+      "description": "UI Redesign - Emerald Glass Components",
+      "quantity": 10,
+      "rate": 125,
+      "amount": 1250
+    },
+    {
+      "id": "item-9phcnxmhd",
+      "invoice_id": "inv-3h83k360k",
+      "description": "pack of rice",
+      "quantity": 4,
+      "rate": 40,
+      "amount": 160
+    },
+    {
+      "id": "item-vf2z8kfn4",
+      "invoice_id": "inv-3h83k360k",
+      "description": "pack of suger",
+      "quantity": 3,
+      "rate": 12,
+      "amount": 36
+    }
+  ]
+}

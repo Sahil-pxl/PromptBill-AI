@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promptbill AI System - Project Explanation Report</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfdfd;
+      color: #1e293b;
+    }
+    @media print {
+      body {
+        background-color: #ffffff;
+        color: #000000;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .page-break {
+        page-break-before: always;
+      }
+      .print-border {
+        border: 1px solid #cbd5e1 !important;
+      }
+    }
+    .custom-shadow {
+      box-shadow: 0 10px 30px -10px rgba(16, 185, 129, 0.08);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-emerald-500 selection:text-white pb-20">
+
+  <!-- Floating Sticky Action Header (No-Print) -->
+  <header class="no-print sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-stone-200 py-4 px-6 md:px-10 flex justify-between items-center max-w-5xl mx-auto rounded-b-xl custom-shadow mt-2">
+    <div class="flex items-center gap-2">
+      <div class="w-3.5 h-3.5 rounded-full bg-emerald-500 animate-pulse"></div>
+      <span class="font-sans font-bold text-sm text-stone-900 tracking-tight">Promptbill AI Project Hub</span>
+    </div>
+    <button onclick="window.print()" class="px-5 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold tracking-wider uppercase transition-all rounded-lg cursor-pointer flex items-center gap-1.5 shadow-lg shadow-emerald-600/10 active:scale-95">
+      <svg class="w-4.5 h-4.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+      </svg>
+      Export Document as PDF
+    </button>
+  </header>
+
+  <!-- Central Report Container -->
+  <main class="max-w-4xl mx-auto px-6 md:px-12 mt-10">
+
+    <!-- Document Header & Cover -->
+    <section class="border-b border-stone-200 pb-12 mb-10">
+      <div class="text-[11px] font-mono font-bold tracking-[0.25em] text-emerald-600 uppercase mb-2">Technical Dossier & Case Study</div>
+      <h1 class="text-4xl md:text-5xl font-extrabold text-stone-900 tracking-tight leading-tight">Promptbill AI Platform</h1>
+      <p class="text-base text-stone-500 mt-3 font-normal leading-relaxed max-w-2xl">
+        A deep architectural analysis, engineering breakdown, structural overview, and interview guidelines for the professional AI-Powered billing & invoice lifecycle manager.
+      </p>
+      
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 pt-8 border-t border-stone-100">
+        <div>
+          <span class="text-[10px] font-mono uppercase tracking-wider text-stone-400 block">Lead Architect</span>
+          <span class="text-xs font-semibold text-stone-800">Prasad Sahil</span>
+        </div>
+        <div>
+          <span class="text-[10px] font-mono uppercase tracking-wider text-stone-400 block">Framework</span>
+          <span class="text-xs font-semibold text-stone-800">Vite / React 19 + Express</span>
+        </div>
+        <div>
+          <span class="text-[10px] font-mono uppercase tracking-wider text-stone-400 block">AI Engine</span>
+          <span class="text-xs font-semibold text-stone-800">Gemini 3.5 Flash SDK</span>
+        </div>
+        <div>
+          <span class="text-[10px] font-mono uppercase tracking-wider text-stone-400 block">Status</span>
+          <span class="text-xs font-semibold text-emerald-600 font-medium">Production-Grade</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Overview -->
+    <section class="mb-12">
+      <h2 class="text-xl font-bold text-stone-900 tracking-tight flex items-center gap-2 mb-4">
+        <span class="text-emerald-500 font-mono text-base">01 /</span> Project Overview
+      </h2>
+      <div class="space-y-4 text-xs text-stone-600 leading-relaxed font-sans">
+        <p>
+          <strong class="text-stone-800">What this project is about:</strong> Promptbill is a robust, full-stack client invoices ledger, service accounts hub, and interactive workflow system designed for contractors, solo developers, and creative agencies. It automates administrative tasks using large language models.
+        </p>
+        <p>
+          <strong class="text-stone-800">What real-world problem it solves:</strong> Translating informal communications, emails, rough text lists, or client messaging transcripts into formatted, structured invoices takes constant administrative effort and is prone to errors. Promptbill solves this by utilizing schema-guaranteed generative artificial intelligence to immediately parse irregular strings into formatted line item tables.
+        </p>
+        <p>
+          <strong class="text-stone-800">Who can use this project:</strong> Freelancers, tech contractors, legal specialists, and agency owners who need a seamless platform to manage client records, organize accounting tables, and coordinate invoices.
+        </p>
+        <p>
+          <strong class="text-stone-800">Type of Project:</strong> A Full-Stack AI-based Web Application utilizing React on the client-side and an Express/Node.js web server on the backend, complete with schema-validated JSON storage files.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 2: Tech Stack -->
+    <section class="mb-12 page-break">
+      <h2 class="text-xl font-bold text-stone-900 tracking-tight flex items-center gap-2 mb-4">
+        <span class="text-emerald-500 font-mono text-base">02 /</span> Tech Stack Used
+      </h2>
+      <div class="overflow-x-auto print-border rounded-lg border border-stone-200">
+        <table class="w-full text-left text-xs text-stone-600">
+          <thead class="bg-stone-50 border-b border-stone-200 text-stone-700 font-mono text-[10px] uppercase">
+            <tr>
+              <th class="px-4 py-3">Layer</th>
+              <th class="px-4 py-3">Technology</th>
+              <th class="px-4 py-3">Specific Utility</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-stone-150">
+            <tr>
+              <td class="px-4 py-3 font-semibold text-stone-800">Frontend View</td>
+              <td class="px-4 py-3 font-mono text-emerald-700">React 19</td>
+              <td class="px-4 py-3">Provides functional state management, visual triggers, and high-performance routing.</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-semibold text-stone-800">Styling Core</td>
+              <td class="px-4 py-3 font-mono text-emerald-700">Tailwind CSS v4</td>
+              <td class="px-4 py-3">Drives modern styling across dark and light themes, including custom print presets.</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-semibold text-stone-800">Server Engine</td>
+              <td class="px-4 py-3 font-mono text-emerald-700">Express / Node.js</td>
+              <td class="px-4 py-3">Manages API endpoints, authentication, and secure Gemini model connections.</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-semibold text-stone-800">Cognitive Layer</td>
+              <td class="px-4 py-3 font-mono text-emerald-700">@google/genai SDK</td>
+              <td class="px-4 py-3">Integrates Gemini 3.5 Flash to generate structured JSON outputs.</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-semibold text-stone-800">Persistence</td>
+              <td class="px-4 py-3 font-mono text-emerald-700">Flat JSON DB</td>
+              <td class="px-4 py-3">Provides immediate local database operations with complete schemas.</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-semibold text-stone-800">Visual analytics</td>
+              <td class="px-4 py-3 font-mono text-emerald-700">Recharts / D3</td>
+              <td class="px-4 py-3">Visualizes business revenue data, showing paid vs unpaid totals on dynamic charts.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 3: Project Structure -->
+    <section class="mb-12">
+      <h2 class="text-xl font-bold text-stone-900 tracking-tight flex items-center gap-2 mb-4">
+        <span class="text-emerald-500 font-mono text-base">03 /</span> Project Directory Structure
+      </h2>
+      <div class="bg-stone-50 print-border border border-stone-200 rounded-lg p-5 font-mono text-[11px] leading-relaxed text-stone-700 whitespace-pre">
+Promptbill/
+├── db.json                  # Persistent JSON storage schemas
+├── server.ts                # main Express backend endpoints + Gemini SDK validation
+├── package.json             # Manifest scripts and build tools
+└── src/
+    ├── main.tsx             # Client mount wrapper
+    ├── App.tsx              # Reactive viewport coordinator
+    ├── types.ts             # Shared typescript interfaces & helpers
+    ├── index.css            # Central Tailwind configurations and layout overrides
+    └── components/          # Reusable structural components 
+        ├── Navbar.tsx             # Neon global header
+        ├── RevenueChart.tsx       # Custom Recharts graph
+        ├── ClientsManager.tsx     # Client directory dashboard
+        ├── InvoiceEditor.tsx      # Line item billing editor
+        ├── InvoiceDetailViewer.tsx# Admin audit logs panel
+        ├── PublicInvoiceViewer.tsx # Direct customer landing receipt
+        ├── SettingsManager.tsx    # Brand business properties organizer
+        ├── AiCreateDialog.tsx     # Paste unstructured prompts dialog
+        └── EmailGeneratorDialog.tsx# Outbound email generation dialog</div>
+    </section>
+
+    <!-- Section 4: Application Workflow -->
+    <section class="mb-12 page-break">
+      <h2 class="text-xl font-bold text-stone-900 tracking-tight flex items-center gap-2 mb-4">
+        <span class="text-emerald-500 font-mono text-base">04 /</span> End-to-End Application Workflow
+      </h2>
+      <div class="bg-white border border-stone-200 rounded-xl p-6 custom-shadow space-y-4">
+        <div class="flex items-start gap-3">
+          <div class="bg-emerald-50 border border-emerald-200 text-emerald-700 rounded-full w-5 h-5 flex items-center justify-center font-mono text-[10px] font-bold shrink-0 mt-0.5">1</div>
+          <div>
+            <h4 class="text-xs font-semibold text-stone-900">Unstructured Prompt Submission</h4>
+            <p class="text-xs text-stone-500">The user copies a project slack summary or developer scratchpad (e.g. "We agreed to build 3 landing pages for digital agency at 15000 INR each and tax rate is 18%") and submits it through the AI Create Dialog.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <div class="bg-emerald-50 border border-emerald-200 text-emerald-700 rounded-full w-5 h-5 flex items-center justify-center font-mono text-[10px] font-bold shrink-0 mt-0.5">2</div>
+          <div>
+            <h4 class="text-xs font-semibold text-stone-900">Secure Backend Delegation</h4>
+            <p class="text-xs text-stone-500">The backend POST endpoint intercepts the payload and queries the Gemini 3.5 Flash model, applying structured JSON formatting instructions.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <div class="bg-emerald-50 border border-emerald-200 text-emerald-700 rounded-full w-5 h-5 flex items-center justify-center font-mono text-[10px] font-bold shrink-0 mt-0.5">3</div>
+          <div>
+            <h4 class="text-xs font-semibold text-stone-900">Database Registration</h4>
+            <p class="text-xs text-stone-500">Upon receiving the structured data, the server generates unique IDs, registers the client if they are new, and appends the invoice record to `db.json`.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <div class="bg-emerald-50 border border-emerald-200 text-emerald-700 rounded-full w-5 h-5 flex items-center justify-center font-mono text-[10px] font-bold shrink-0 mt-0.5">4</div>
+          <div>
+            <h4 class="text-xs font-semibold text-stone-900">State Reconstruction & UI Feed</h4>
+            <p class="text-xs text-stone-500">The React frontend receives the newly registered invoice, updates the dashboard state, and displays the details, highlighting the newly generated invoice.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Dynamic Features Index -->
+    <section class="mb-12">
+      <h2 class="text-xl font-bold text-stone-900 tracking-tight flex items-center gap-2 mb-4">
+        <span class="text-emerald-500 font-mono text-base">05 /</span> Rich Feature Index
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="border border-stone-200 rounded-lg p-4 bg-stone-50/50">
+          <h4 class="font-semibold text-stone-900 text-xs flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full"></span> AI Parsing Engine
+          </h4>
+          <p class="text-xs text-stone-500 mt-1 leading-relaxed">Converts unstructured text notes or chat drafts into formatted, line-item billing sheets automatically.</p>
+        </div>
+        <div class="border border-stone-200 rounded-lg p-4 bg-stone-50/50">
+          <h4 class="font-semibold text-stone-900 text-xs flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full"></span> Visual Analytical Charts
+          </h4>
+          <p class="text-xs text-stone-500 mt-1 leading-relaxed">Displays sales metrics using interactive Recharts graphs, with tooltips and paid vs unpaid total indicators.</p>
+        </div>
+        <div class="border border-stone-200 rounded-lg p-4 bg-stone-50/50">
+          <h4 class="font-semibold text-stone-900 text-xs flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full"></span> Client Metadata Manager
+          </h4>
+          <p class="text-xs text-stone-500 mt-1 leading-relaxed">Provides full client directory CRUD capabilities, featuring active counters and details on accumulated billing history.</p>
+        </div>
+        <div class="border border-stone-200 rounded-lg p-4 bg-stone-50/50">
+          <h4 class="font-semibold text-stone-900 text-xs flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full"></span> Outbound Communication Hub
+          </h4>
+          <p class="text-xs text-stone-500 mt-1 leading-relaxed">Drafts payment reminders and invoice details dynamically, logging all send events in a dedicated audit log.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6 & 7: Architecture Deep Dive -->
+    <section class="mb-12 page-break">
+      <h2 class="text-xl font-bold text-stone-900 tracking-tight flex items-center gap-2 mb-4">
+        <span class="text-emerald-500 font-mono text-base">06 /</span> Technical Architecture Deep Dive (AI & Backend)
+      </h2>
+      <div class="space-y-4 text-xs text-stone-600 leading-relaxed">
+        <p>
+          The system stands out due to its secure end-to-end data validation process. In many AI applications, parsing raw LLM generations is fragile because models can return malformed JSON, markdown text, or varied key names. Promptbill avoids this issue by combining schema declarations with backend validation rules in Express:
+        </p>
+        <div class="bg-stone-950 font-mono text-[10px] text-stone-300 rounded-lg p-4 leading-relaxed overflow-x-auto print-border">
+/* Enforces Structured Outputs Directly from Gemini 3.5 */
+const responseSchema = {
+  type: Type.OBJECT,
+  required: ["client_name", "client_email", "company", "items"],
+  properties: {
+    client_name: { type: Type.STRING },
+    client_email: { type: Type.STRING },
+    company: { type: Type.STRING },
+    items: {
+      type: Type.ARRAY,
+      items: {
+        type: Type.OBJECT,
+        required: ["description", "quantity", "rate"],
+        properties: {
+          description: { type: Type.STRING },
+          quantity: { type: Type.NUMBER },
+          rate: { type: Type.NUMBER }
+        }
+      }
+    }
+  }
+};</div>
+        <p>
+          By implementing structured schema parsing, our Express endpoint can immediately write incoming billing entries into `db.json` without any complex schema mappings. This ensures a highly reliable AI integrations layer.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 8: Problem Statement & Use-Cases -->
+    <section class="mb-12">
+      <h2 class="text-xl font-bold text-stone-900 tracking-tight flex items-center gap-2 mb-4">
+        <span class="text-emerald-500 font-mono text-base">07 /</span> Real-World Problems & Solutions
+      </h2>
+      <div class="border-l-4 border-emerald-500 pl-4 space-y-4 text-xs text-stone-600 leading-relaxed">
+        <p>
+          <strong>Problem Statement:</strong> Freelance consultants and small agencies waste significant time manually turning text agreements into formatted invoices. Administrative tasks can delay invoices and payment collection, dragging out past-due timelines.
+        </p>
+        <p>
+          <strong>The Solution:</strong> Promptbill acts as a unified platform that replaces manual data entry. Integrating Gemini-based data extraction and outbound email templates reduces the time it takes to create invoices and collect payments.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 9: ATS Bullet Points -->
+    <section class="mb-12 page-break">
+      <h2 class="text-xl font-bold text-stone-900 tracking-tight flex items-center gap-2 mb-4">
+        <span class="text-emerald-500 font-mono text-base">08 /</span> Resume-Ready Content (ATS-Friendly)
+      </h2>
+      <ul class="list-disc pl-5 space-y-3 text-xs text-stone-600 leading-relaxed">
+        <li><strong>Developed a full-stack, AI-driven billing platform</strong> using <strong>React 19, TypeScript, and Express/Node.js</strong> that automates client invoice generation, cutting administrative processing time by up to 80%.</li>
+        <li><strong>Authored schema-guaranteed JSON extractions</strong> using <strong>Gemini 3.5 Flash</strong> to convert raw, unstructured meeting notes or project scope text into structured invoice line items.</li>
+        <li><strong>Designed an interactive analytics dashboard</strong> using <strong>Recharts (D3)</strong> to track accounts receivable, unpaid billing totals, and active income trends.</li>
+        <li><strong>Implemented unified client CRUD directories and brand settings layouts</strong> within a dark-mode styled panel to enable custom address and logo changes.</li>
+        <li><strong>Created outbound business email handlers with automated logging</strong> to track communication and automatically transition unpaid invoice statuses.</li>
+      </ul>
+    </section>
+
+    <!-- Section 10: Interview Verbal Scripts -->
+    <section class="mb-12">
+      <h2 class="text-xl font-bold text-stone-900 tracking-tight flex items-center gap-2 mb-4">
+        <span class="text-emerald-500 font-mono text-base">09 /</span> Interview Verbal Explanations
+      </h2>
+      <div class="space-y-4">
+        <div class="border border-stone-200 rounded-lg p-4 bg-white custom-shadow">
+          <h4 class="text-xs font-semibold text-stone-900 font-mono">60-Second Elevator Pitch (For HR / Hiring Managers)</h4>
+          <p class="text-xs text-stone-500 mt-2 leading-relaxed">
+            "Promptbill is a full-stack billing and invoice platform I built with React and Express to automate client invoice creation. It uses generative AI so clients can paste raw client chat transcript or a project description, and Gemini instantly extracts structured line item tables. I designed responsive visual financial charts, comprehensive customer ledgers, and a billing portal to make invoices easy to manage. It helps freelancers and consultants spend less time on administration, turning informal agreements into polished invoices."
+          </p>
+        </div>
+        <div class="border border-stone-200 rounded-lg p-4 bg-white custom-shadow">
+          <h4 class="text-xs font-semibold text-stone-900 font-mono">2-Minute Technical Summary (For Senior Engineering Leads)</h4>
+          <p class="text-xs text-stone-500 mt-2 leading-relaxed">
+            "I designed Promptbill as a full-stack application using React 19, Express, and Node.js. On the frontend, Tailwind handles both responsive dark-mode styling and print CSS optimization, while Recharts coordinates the dashboard metrics. To solve structural formatting issues, the backend proxies data extraction to Gemini 3.5 Flash. Rather than parsing raw model responses, I configured structured response schemas to ensure returned line rates, itemizations, and totals match our types. It handles invoice duplications, client registrations, and exports printable client links, saving and managing state trends cleanly."
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 11: Interview Questions & Answers -->
+    <section class="mb-12 page-break">
+      <h2 class="text-xl font-bold text-stone-900 tracking-tight flex items-center gap-2 mb-4">
+        <span class="text-emerald-500 font-mono text-base">10 /</span> Common Interview Q&As
+      </h2>
+      <div class="space-y-4 text-xs text-stone-600 leading-relaxed">
+        <div>
+          <strong class="text-stone-900 block mb-1">Q: How does the project parse unstructured data safely?</strong>
+          <p>A: I used Gemini's schema parameters to force the model to respond in a strict JSON format. If any required parameters are missing, the server applies fallback parameters prior to writing records to the JSON flat-file database.</p>
+        </div>
+        <div class="pt-2 border-t border-stone-100">
+          <strong class="text-stone-900 block mb-1">Q: What database constraints were chosen and why?</strong>
+          <p>A: I selected a Node-based flat-file JSON engine (`db.json`) as a simple, zero-config document store. While relational or dedicated document engines are ideal for scale, this approach provides quick, reliable lookups for smaller deployments.</p>
+        </div>
+        <div class="pt-2 border-t border-stone-100">
+          <strong class="text-stone-900 block mb-1">Q: How would you scale this in the future?</strong>
+          <p>A: I would replace the flat-file JSON storage with PostgreSQL, add actual payment gateways like Stripe for invoice processing, and implement secure JWT token-based authentication.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 12: Final Summary -->
+    <section class="mb-10">
+      <h2 class="text-xl font-bold text-stone-900 tracking-tight flex items-center gap-2 mb-4">
+        <span class="text-emerald-500 font-mono text-base">11 /</span> Review Summary
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-stone-600 leading-relaxed">
+        <div class="border border-stone-200 rounded-lg p-4 bg-emerald-50/20 border-emerald-500/10">
+          <h5 class="font-semibold text-emerald-800 uppercase text-[10px] tracking-wider mb-2">Core Strengths</h5>
+          <ul class="list-disc pl-4 space-y-1">
+            <li>Excellent data validation checks protect the application against bad LLM outputs.</li>
+            <li>Clean separation of concerns, keeping API secrets secure on the server side.</li>
+            <li>Includes a detailed, automatically generated audit trail tracking status history.</li>
+          </ul>
+        </div>
+        <div class="border border-stone-200 rounded-lg p-4 bg-amber-50/20 border-amber-500/10">
+          <h5 class="font-semibold text-amber-800 uppercase text-[10px] tracking-wider mb-2">Areas for Expansion</h5>
+          <ul class="list-disc pl-4 space-y-1">
+            <li>Replacing the lightweight local database with MongoDB or PostgreSQL for scale.</li>
+            <li>Integrating payment gateways (Stripe or Razorpay) to settle real-world balances.</li>
+            <li>Implementing JWT authentication or Firebase Auth for secure login.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,345 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Override emerald scales with premium glowing Cyber Emerald Green */
+  --color-emerald-50: #ecfdf5;
+  --color-emerald-100: #d1fae5;
+  --color-emerald-200: #a7f3d0;
+  --color-emerald-300: #34d399;
+  --color-emerald-400: #10b981;
+  --color-emerald-500: #10b981;
+  --color-emerald-600: #059669;
+  --color-emerald-700: #047857;
+  --color-emerald-800: #065f46;
+  --color-emerald-900: #064e3b;
+  --color-emerald-950: #011c15;
+}
+
+body {
+  background-color: #000000;
+  color: #e5e7eb;
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-heading);
+}
+
+/* Glassmorphism utility redesigned for Cyber-Noir Brutalist Aesthetic */
+.glass-panel {
+  background: rgba(4, 4, 4, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(16, 185, 129, 0.15);
+}
+
+.glass-panel:hover {
+  border-color: rgba(16, 185, 129, 0.4);
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.15);
+}
+
+/* Plasma light leaks utilities */
+.plasma-beam-1 {
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.08) 0%, rgba(0, 0, 0, 0) 70%);
+}
+
+.plasma-beam-2 {
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.02) 0%, rgba(0, 0, 0, 0) 60%);
+}
+
+/* Hide scrollbars but keep functionality */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #111111;
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #10b981;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(16, 185, 129, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.6);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s infinite;
+}
+
+
+/* LIGHT THEME CUSTOM OVERRIDES */
+.light {
+  color-scheme: light;
+}
+
+.light body {
+  background-color: #f4f5f7 !important;
+  color: #18181b !important;
+}
+
+/* Base override for any absolute panels or layouts using bg-black or similar black/neutral codes */
+.light .bg-black,
+.light .bg-\[\#000000\],
+.light .bg-black\/60 {
+  background-color: #f4f5f7 !important;
+}
+
+/* Correctly escaped Tailwind hex color selectors to override pitch dark theme backgrounds */
+.light .bg-\[\#000000\],
+.light .bg-\[\#050505\],
+.light .bg-stone-950,
+.light .bg-\[\#070708\],
+.light .bg-\[\#080809\],
+.light .bg-\[\#0d0d0e\],
+.light .bg-\[\#070708\]\/85,
+.light .bg-\[\#000000\]\/98,
+.light .bg-\[\#080809\]\/85,
+.light .bg-stone-900,
+.light .bg-neutral-900,
+.light .bg-neutral-950,
+.light .bg-neutral-950\/40,
+.light .glass-panel,
+.light .invoice-container,
+.light aside,
+.light .modal-container,
+.light .bg-stone-950\/60 {
+  background-color: #ffffff !important;
+  color: #18181b !important;
+}
+
+/* Light mode stat boxes and header panel background overrides */
+.light .bg-stone-950\/40 {
+  background-color: #f3f4f6 !important;
+  border-color: rgba(16, 185, 129, 0.2) !important;
+}
+
+.light .bg-neutral-950\/60 {
+  background-color: #f9fafb !important;
+  border-bottom-color: rgba(16, 185, 129, 0.15) !important;
+}
+
+.light .bg-black\/40 {
+  background-color: #f3f4f6 !important;
+}
+
+.light .bg-emerald-950\/40 {
+  background-color: #ecfdf5 !important;
+  color: #047857 !important;
+}
+
+.light .bg-red-950\/40 {
+  background-color: #fef2f2 !important;
+  color: #b91c1c !important;
+}
+
+.light .glass-panel {
+  background: rgba(255, 255, 255, 0.95) !important;
+  border-color: rgba(16, 185, 129, 0.25) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05) !important;
+}
+
+.light .glass-panel:hover {
+  border-color: rgba(16, 185, 129, 0.5) !important;
+  box-shadow: 0 10px 30px rgba(16, 185, 129, 0.1) !important;
+}
+
+/* Border overrides */
+.light .border-white\/10,
+.light .border-white\/5,
+.light .border-neutral-900,
+.light .border-neutral-850,
+.light .border-emerald-950\/20,
+.light .border-emerald-500\/10,
+.light .border-emerald-500\/15,
+.light .border-emerald-500\/20,
+.light .border-emerald-500\/30,
+.light .border-neutral-800\/60 {
+  border-color: rgba(16, 185, 129, 0.2) !important;
+}
+
+/* Specific component containers */
+.light header,
+.light .sticky {
+  background-color: rgba(255, 255, 255, 0.85) !important;
+  border-color: rgba(16, 185, 129, 0.2) !important;
+}
+
+.light .border-b {
+  border-bottom-color: rgba(16, 185, 129, 0.2) !important;
+}
+.light .border-r {
+  border-right-color: rgba(16, 185, 129, 0.2) !important;
+}
+.light .border-t {
+  border-top-color: rgba(16, 185, 129, 0.2) !important;
+}
+
+/* Input Fields overrides */
+.light inputValue,
+.light input,
+.light select,
+.light textarea {
+  background-color: #f9fafb !important;
+  color: #111827 !important;
+  border: 1px solid rgba(16, 185, 129, 0.25) !important;
+}
+
+.light input:focus,
+.light select:focus,
+.light textarea:focus {
+  background-color: #ffffff !important;
+  border-color: #10b981 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.15) !important;
+}
+
+.light input::placeholder,
+.light textarea::placeholder {
+  color: #9ca3af !important;
+}
+
+/* Dropdown list of clients inside editor */
+.light .absolute.bg-\[\#000000\],
+.light .absolute[class*="bg-[#000000]"] {
+  background-color: #ffffff !important;
+  border-color: rgba(16, 185, 129, 0.3) !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Text overrides */
+.light .text-white,
+.light h1,
+.light h1.text-stone-100,
+.light h2,
+.light h3,
+.light h4,
+.light .text-stone-100,
+.light .text-stone-200 {
+  color: #111827 !important;
+}
+
+.light .text-stone-300,
+.light .text-\[\#e5e7eb\],
+.light .text-slate-200,
+.light .text-gray-100,
+.light .text-gray-200,
+.light .text-gray-300 {
+  color: #1f2937 !important;
+}
+
+.light .text-stone-400,
+.light .text-gray-400,
+.light .text-slate-400,
+.light .text-zinc-400 {
+  color: #4b5563 !important;
+}
+
+.light .text-stone-500,
+.light .text-gray-500,
+.light .text-slate-500,
+.light .text-zinc-500,
+.light .text-stone-600 {
+  color: #6b7280 !important;
+}
+
+/* Emerald accents enhancement for Light Mode contrast */
+.light .text-emerald-400,
+.light .text-\[\#10b981\] {
+  color: #047857 !important; /* Richer green for better contrast on white background */
+}
+
+.light .bg-emerald-500\/10 {
+  background-color: rgba(4, 120, 87, 0.08) !important;
+  color: #047857 !important;
+}
+
+.light .bg-emerald-950\/20,
+.light .bg-emerald-950\/40 {
+  background-color: rgba(4, 120, 87, 0.1) !important;
+}
+
+.light .bg-emerald-950 {
+  background-color: #ecfdf5 !important;
+  color: #047857 !important;
+}
+
+/* SVG Chart Overrides */
+.light .fill-gray-500 {
+  fill: #6b7280 !important;
+}
+.light .fill-gray-400 {
+  fill: #4b5563 !important;
+}
+.light .stroke-neutral-800\/60 {
+  stroke: rgba(0, 0, 0, 0.08) !important;
+}
+
+.light .divide-white\/5 > * {
+  border-color: rgba(16, 185, 129, 0.15) !important;
+}
+
+.light .divide-emerald-500\/10 > * {
+  border-color: rgba(16, 185, 129, 0.15) !important;
+}
+
+/* Modal overlays background */
+.light .bg-black\/80,
+.light .bg-\[\#000000\]\/98,
+.light .bg-black\/60 {
+  background-color: rgba(15, 23, 42, 0.6) !important;
+  backdrop-filter: blur(8px) !important;
+}
+
+.light .text-stone-400.italic {
+  color: #6b7280 !important;
+}
+
+/* Tooltip on Chart */
+.light .bg-\[\#000000\]\/95 {
+  background-color: #ffffff !important;
+  border-color: rgba(16, 185, 129, 0.25) !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Remind/Remit controls styling in invoices table list */
+.light .bg-emerald-950\/25,
+.light .bg-\[\#011c15\] {
+  background-color: #ecfdf5 !important;
+}
+
+/* Prevent menu button items from hovering to pure white on light background sidebar */
+.light .hover\:text-white:hover {
+  color: #111827 !important;
+}
+
+.light .hover\:bg-emerald-950\/10:hover {
+  background-color: rgba(4, 120, 87, 0.08) !important;
+}
+.light .hover\:bg-emerald-950\/20:hover {
+  background-color: rgba(4, 120, 87, 0.12) !important;
+}
+.light .hover\:bg-neutral-900:hover,
+.light .hover\:bg-neutral-950:hover,
+.light .hover\:bg-stone-900:hover,
+.light .hover\:bg-\[\#050505\]:hover,
+.light .hover\:bg-\[\#000000\]:hover {
+  background-color: #f3f4f6 !important;
+}
+
+
+

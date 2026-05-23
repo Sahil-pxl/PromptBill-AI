@@ -1,0 +1,6 @@
+{
+  "name": "Promptbill",
+  "description": "An AI-powered professional billing and invoice system that supports automatic schema extraction, client tracking, and email reminder generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
